@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_settings">Settings</string>
+    <string name="todays_habits">Today\'s Habits</string>
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="empty_habits_title">Start your daily flow</string>
+    <string name="empty_habits_subtitle">Build effortless momentum with mindful daily rituals. Pick a starter below or craft your own.</string>
+    <string name="export_data_subject">HabitFlow Backup Export</string>
+    <string name="reminder_channel_name">Habit Reminders</string>
+    <string name="reminder_channel_description">Gentle daily nudges for your HabitFlow routines</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "An Apple Liquid Glass inspired habit tracker with animated streaks, analytics charts, interactive calendar, and customizable dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
